@@ -1,0 +1,162 @@
+(footprint "Heatsink_AM4AM5_kinda"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vibes Based AM4/AM5 cooler with mounts, Models by Grabcad users \"MM Design\" and Ardouin Ivan")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8b641ca8-7a9c-4a1b-ae38-eb0bce98575b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1a9326e1-37d2-461a-9650-bb965730e824")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f580993a-0ac0-4a6f-9053-2129923866a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1bd927e-dd01-40fa-97e3-0de2a88cca01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Model1" "https://grabcad.com/library/amd-am5-socket-lga1718-1"
+		(at 0 0 0)
+		(layer "User.1")
+		(hide yes)
+		(uuid "677edc03-8a1f-4395-a513-46b0097e0443")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Moldel2" "https://grabcad.com/library/amd-wraith-prim-1"
+		(at 0 0 0)
+		(layer "User.1")
+		(hide yes)
+		(uuid "48be992e-352d-48fd-8545-a8b4e19e6b47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -33 -50.87)
+		(end 33 -37.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7232d472-2360-49a5-bc62-4ddb1e35a62c")
+	)
+	(fp_rect
+		(start 33 50.87)
+		(end -33 37.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "36cbfd5f-bc1a-4542-821c-8e19bff049bb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9bdfc3c8-e948-4909-984d-fd82200c6a10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -27 -45 180)
+		(size 7 7)
+		(drill 5.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "251dee94-0999-4da1-9c6e-b69652c41385")
+	)
+	(pad "1" thru_hole circle
+		(at -27 45)
+		(size 7 7)
+		(drill 5.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f48a5d17-2153-45af-8706-956a93118e5e")
+	)
+	(pad "1" thru_hole circle
+		(at 27 -45 180)
+		(size 7 7)
+		(drill 5.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "72883366-2d7b-4ff5-a5e8-7e7281f67203")
+	)
+	(pad "1" thru_hole circle
+		(at 27 45)
+		(size 7 7)
+		(drill 5.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1fb96e13-1e80-406b-a33b-da18aa2a6946")
+	)
+	(embedded_fonts no)
+	(model "${AUTOMATED}/Heatsink/Cooler-Assembly.step"
+		(offset
+			(xyz 0 0 -1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

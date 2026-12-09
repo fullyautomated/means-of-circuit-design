@@ -242,34 +242,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -16.51 0)
+				(at -12.7 -24.13 0)
 				(length 2.54)
-				(name "S1B"
+				(name "S4B"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at -12.7 -19.05 0)
-				(length 2.54)
-				(name "S2B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -296,16 +278,34 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 -24.13 0)
+				(at -12.7 -19.05 0)
 				(length 2.54)
-				(name "S4B"
+				(name "S2B"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "10"
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -16.51 0)
+				(length 2.54)
+				(name "S1B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)

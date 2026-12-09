@@ -1,0 +1,214 @@
+(footprint "L_SMMS-1770"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Inductor, Molding Power, SMMS-1770, 17.2x17.5x7.0mm")
+	(tags "shielded SMT")
+	(property "Reference" "REF**"
+		(at 0 -9.53 0)
+		(layer "F.SilkS")
+		(uuid "624cebb6-a5a1-4e37-996e-a773279a5ab5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Molding_Power_SMMS_1770"
+		(at 0 9.53 0)
+		(layer "F.Fab")
+		(uuid "e09425a2-13f4-4488-bbcf-9719957ce404")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590225524036567040"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "51e58558-8a8c-4408-ac33-4195329964cf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "1770"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7cf7d3b9-b193-451b-946f-f9179f2eb78a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "inductor/SMD"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "54e05967-59ad-4dc1-9ff8-f33a2d6ac7c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -8.685 -8.685)
+		(end 8.685 -8.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cfa93868-8b79-4c81-9c88-0196cd2e0b3b")
+	)
+	(fp_line
+		(start -8.685 -6.485)
+		(end -8.685 -8.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d056c1bc-7b72-4613-8866-d9d64a57c762")
+	)
+	(fp_line
+		(start -8.685 8.685)
+		(end -8.685 6.485)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ac6870ed-4d74-4fd0-9c8c-c9d40e551b55")
+	)
+	(fp_line
+		(start 8.685 -8.685)
+		(end 8.685 -6.485)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f9e744e-311a-47a7-8b8d-c82349352b24")
+	)
+	(fp_line
+		(start 8.685 6.485)
+		(end 8.685 8.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ea15c316-c8f3-46ff-8165-2ed973ee4de5")
+	)
+	(fp_line
+		(start 8.685 8.685)
+		(end -8.685 8.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63cbfd0b-9c8a-47d9-95d4-d30f9dd32034")
+	)
+	(fp_line
+		(start -9.85 -8.85)
+		(end 9.85 -8.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c9f746f3-b2d2-411e-b595-3f025a6e9e8f")
+	)
+	(fp_line
+		(start -9.85 8.85)
+		(end -9.85 -8.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "258e41e9-c011-469f-bfc2-981ead3aa9c6")
+	)
+	(fp_line
+		(start 9.85 -8.85)
+		(end 9.85 8.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "48bc569e-c3f6-4302-9262-d944f593f2ce")
+	)
+	(fp_line
+		(start 9.85 8.85)
+		(end -9.85 8.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bfcc128f-3406-4aaf-a7d5-9e4d3544f970")
+	)
+	(fp_rect
+		(start -8.575 -8.575)
+		(end 8.575 8.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "977b1526-4701-4d46-9b4a-6b6d34ce10b9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "23fec35d-d3ec-4e06-b71d-373fdcbcf4cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -7.9775 0)
+		(size 3.545 12.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.086957)
+		(uuid "0c05ba4d-e238-4b01-85be-0bf0bbf85624")
+	)
+	(pad "2" smd roundrect
+		(at 7.9775 0)
+		(size 3.545 12.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.086957)
+		(uuid "f9511ea5-36c6-4ffb-af53-48b03f40cda8")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Vishay_IHLP-6767.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
