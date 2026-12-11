@@ -346,25 +346,6 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(hide yes)
-				(name "PAD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
 		(symbol "OPA564DWD_0_1"
 			(polyline
