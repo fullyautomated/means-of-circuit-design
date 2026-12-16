@@ -85,177 +85,6 @@
 			)
 		)
 		(symbol "OPA564DWD_0_0"
-			(pin passive line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(hide yes)
-				(name "V-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 16.51 270)
-				(length 4.3688)
-				(hide yes)
-				(name "V+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 16.51 270)
-				(length 4.3688)
-				(hide yes)
-				(name "V+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 16.51 270)
-				(length 4.3688)
-				(hide yes)
-				(name "V+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 12.7 0 180)
-				(length 2.54)
-				(hide yes)
-				(name "VOUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(hide yes)
-				(name "V-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(hide yes)
-				(name "V-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(hide yes)
-				(name "V-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(hide yes)
-				(name "V-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin power_in line
 				(at -7.62 16.51 270)
 				(length 5.9182)
@@ -310,42 +139,6 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -10.16 16.51 270)
-				(length 4.3688)
-				(name "V+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 -16.51 90)
-				(length 4.3688)
-				(name "V-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
 		(symbol "OPA564DWD_0_1"
 			(polyline
@@ -362,24 +155,6 @@
 			)
 		)
 		(symbol "OPA564DWD_1_0"
-			(pin output line
-				(at 12.7 0 180)
-				(length 2.54)
-				(name "VOUT"
-					(effects
-						(font
-							(size 0.635 0.635)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
 				(at -2.54 -16.51 90)
 				(length 8.763)
@@ -419,7 +194,7 @@
 			(pin output line
 				(at -2.54 16.51 270)
 				(length 8.89)
-				(name "~{IFLAG}"
+				(name "IFLAG"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -455,7 +230,7 @@
 			(pin output line
 				(at -5.08 16.51 270)
 				(length 7.366)
-				(name "~{TFLAG}"
+				(name "TFLAG"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -463,6 +238,60 @@
 					)
 				)
 				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -16.51 90)
+				(length 4.3688)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[1,10,11,20,7,8]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 0 180)
+				(length 2.54)
+				(name "VOUT"
+					(effects
+						(font
+							(size 0.635 0.635)
+						)
+					)
+				)
+				(number "[5,6]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 16.51 270)
+				(length 4.3688)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[19,3,4,2]"
 					(effects
 						(font
 							(size 1.27 1.27)
